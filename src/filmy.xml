@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filmy>
+    <film>
+        <nazev>Forrest Gump</nazev>
+        <reziser>Robert Zemeckis</reziser>
+        <rok>1994</rok>
+        <zanr>Drama</zanr>
+        <hodnoceni>8.8</hodnoceni>
+    </film>
+    <film>
+        <nazev>The Dark Knight</nazev>
+        <reziser>Christopher Nolan</reziser>
+        <rok>2008</rok>
+        <zanr>Akcni</zanr>
+        <hodnoceni>9.0</hodnoceni>
+    </film>
+    <film>
+        <nazev>Pulp Fiction</nazev>
+        <reziser>Quentin Tarantino</reziser>
+        <rok>1994</rok>
+        <zanr>Thriller</zanr>
+        <hodnoceni>8.9</hodnoceni>
+    </film>
+    <film>
+        <nazev>Titanic</nazev>
+        <reziser>James Cameron</reziser>
+        <rok>1997</rok>
+        <zanr>Drama</zanr>
+        <hodnoceni>7.9</hodnoceni>
+    </film>
+    <film>
+        <nazev>Blade Runner</nazev>
+        <reziser>Ridley Scott</reziser>
+        <rok>1982</rok>
+        <zanr>Sci-fi</zanr>
+        <hodnoceni>8.1</hodnoceni>
+    </film>
+</filmy>
